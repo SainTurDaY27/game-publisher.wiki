@@ -48,7 +48,7 @@ respond:
 }
 ``` 
 ------------------------ 
-- PATCH /api/data/edit/{}  
+- PATCH /api/data/edit/  
 
 request:  
 ```
@@ -76,7 +76,7 @@ respond:
 }
 ``` 
 ------------------------ 
-- POST /api/data/add/{}  
+- POST /api/data/add/  
 
 request:  
 ```
@@ -103,7 +103,7 @@ respond:
 }
 ```
 ------------------------ 
-- DELETE /api/data/remove/{}  
+- DELETE /api/data/remove/  
 
 request:  
 ```
