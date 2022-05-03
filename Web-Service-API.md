@@ -22,6 +22,7 @@ Status code ```415``` : Rejecting the request from unsupported format of data.
 
 ## Example request/response for each endpoint
 - GET /api/data/  
+
 request:  -  
 respond:   
 ```
@@ -47,6 +48,7 @@ respond:
 }
 ```  
 - PATCH /api/data/edit/{}  
+
 request:  
 ```
 {
@@ -73,6 +75,7 @@ respond:
 }
 ``` 
 - POST /api/data/add/{}  
+
 request:  
 ```
 {
@@ -98,6 +101,7 @@ respond:
 }
 ```
 - DELETE /api/data/remove/{}  
+
 request:  
 ```
 {
