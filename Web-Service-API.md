@@ -23,8 +23,29 @@ Status code ```415``` : Rejecting the request from unsupported format of data.
 
 ## Example request/response for each endpoint
 - GET /api/data/  
-request:  
-respond:     
+request:  -  
+respond:   
+```
+{
+    "data": [
+        {
+            "game_id": 1,
+            "game_name": "Panzer Tactics",
+            "published_year": 2007,
+            "game_type": "Strategy",
+            "publisher_id": 1
+        },
+        {
+            "game_id": 2,
+            "game_name": "Boulder Dash: Rocks!",
+            "published_year": 2007,
+            "game_type": "Puzzle",
+            "publisher_id": 1
+        },
+        ... (All data)
+    ]
+}
+```  
 - PATCH /api/data/edit/{}  
 request:  
 respond:   
